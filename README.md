@@ -1,21 +1,27 @@
-<<<<<<< HEAD
-# React + Vite
+# MedSync - Final Year Project (FYP)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## 📌 Project Overview
+MedSync is a comprehensive healthcare platform designed to connect patients, doctors, and administration seamlessly. This project is being developed as a Final Year Project (FYP).
 
-Currently, two official plugins are available:
+## 📂 Repository Structure
+- **frontend/**: User Interface built with React and Vite.
+- **backend/**: Server-side logic and RESTful APIs.
+- **ai-service/**: AI/ML models and services.
+- **database/**: Database schemas and queries.
+- **docs/**: All project documentation, including FYP chapters.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Frontend Setup Instructions
+To run the frontend locally:
+1. Navigate to the frontend directory:
+   cd frontend
+2. Install dependencies:
+   npm install
+3. Start the development server:
+   npm run dev
 
-## React Compiler
+## 📖 Documentation
+All detailed documentation, including Chapter 1 (Introduction), can be found in the **docs/** folder.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-=======
-# FYP-Project
-Final Year Project — Documentation, System Design, Source Code and Testing.
->>>>>>> origin/main
+## 👨‍💻 Developers
+- **Malik Usama**
+- **Muhammad Anees**
