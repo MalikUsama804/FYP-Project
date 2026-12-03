@@ -31,7 +31,7 @@ export default function Sidebar({ onClose }) {
           </NavLink>
         ))}
       </nav>
-      
+
       <div style={{ marginTop: 'auto', padding: '16px', background: '#f8fafc', borderRadius: '12px', display: 'flex', alignItems: 'center', gap: '12px' }}>
         <div style={{ width: 36, height: 36, borderRadius: '50%', background: '#0a6cf0', color: 'white', display: 'grid', placeItems: 'center', fontWeight: 'bold' }}>A</div>
         <div style={{ display: 'flex', flexDirection: 'column' }}>

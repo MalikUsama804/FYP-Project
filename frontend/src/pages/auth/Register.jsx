@@ -27,7 +27,7 @@ export default function Register() {
         <div className="auth-box">
           <h2 className="auth-title">Create account</h2>
           <p className="auth-subtitle">Staff accounts are activated by admin.</p>
-          
+
           <form onSubmit={submit} className="auth-form">
             <div className="input-group">
               <label>Full Name</label>
