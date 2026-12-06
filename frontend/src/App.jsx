@@ -6,6 +6,9 @@ import AppLayout from './components/layout/AppLayout';
 
 import UsersPage from './pages/admin/UsersPage';
 import TemplatesPage from './pages/admin/TemplatesPage';
+import RulesPage from './pages/admin/RulesPage';
+import AuditPage from './pages/admin/AuditPage';
+
 
 const DummyPage = ({ title }) => (
   <div style={{ padding: '40px', textAlign: 'center' }}>
@@ -20,13 +23,14 @@ export default function App() {
       <Route path="/" element={<Navigate to="/login" replace />} />
       <Route path="/login" element={<Login />} />
       <Route path="/signup" element={<Register />} />
-
+      
+     
       <Route element={<AppLayout />}>
         <Route path="/admin" element={<AdminHome />} />
-        <Route path="/admin/users" element={<UsersPage />} />
+         <Route path="/admin/users" element={<UsersPage />} />
         <Route path="/admin/templates" element={<TemplatesPage />} />
-        <Route path="/admin/rules" element={<DummyPage title="Reminder & Alert Rules" />} />
-        <Route path="/admin/audit" element={<DummyPage title="Audit Log" />} />
+        <Route path="/admin/rules" element={<RulesPage />} />
+        <Route path="/admin/audit" element={<AuditPage />} />
         <Route path="/analytics" element={<DummyPage title="Analytics" />} />
         <Route path="/notifications" element={<DummyPage title="Notifications" />} />
       </Route>

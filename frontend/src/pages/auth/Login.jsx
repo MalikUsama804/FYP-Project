@@ -9,20 +9,20 @@ export default function Login() {
 
   const submit = (e) => {
     e.preventDefault();
-
-    // Fake login logic (for UI testing)
+    
+    // Fake Login Logic (UI Testing ke liye)
     if (!form.email || !form.password) {
       alert('Please enter email and password.');
       return;
     }
 
     alert('Login Successful!');
-
-    // Check if email contains "admin", then redirect to Admin Dashboard
+    
+    
     if (form.email.includes('admin')) {
-      navigate('/admin');
+      navigate('/admin'); 
     } else {
-      navigate('/dashboard'); // For any other account (for the future)
+      navigate('/dashboard'); 
     }
   };
 
@@ -42,7 +42,7 @@ export default function Login() {
         <div className="auth-box">
           <h2 className="auth-title">Sign in</h2>
           <p className="auth-subtitle">Welcome back. Sign in to continue to MedSync.</p>
-
+          
           <div className="auth-tab-container">
             <button type="button" className="auth-tab">Staff Login</button>
           </div>
@@ -50,23 +50,23 @@ export default function Login() {
           <form onSubmit={submit} className="auth-form">
             <div className="input-group">
               <label>E-mail address</label>
-              <input
-                type="email"
-                value={form.email}
-                onChange={(e) => setForm({ ...form, email: e.target.value })}
-                placeholder="admin@medsync.demo"
-                required
+              <input 
+                type="email" 
+                value={form.email} 
+                onChange={(e) => setForm({ ...form, email: e.target.value })} 
+                placeholder="admin@medsync.demo" 
+                required 
               />
             </div>
-
+            
             <div className="input-group password-group">
               <label>Password</label>
-              <input
-                type={show ? 'text' : 'password'}
-                value={form.password}
-                onChange={(e) => setForm({ ...form, password: e.target.value })}
-                placeholder="••••••••"
-                required
+              <input 
+                type={show ? 'text' : 'password'} 
+                value={form.password} 
+                onChange={(e) => setForm({ ...form, password: e.target.value })} 
+                placeholder="••••••••" 
+                required 
               />
               <button type="button" onClick={() => setShow(!show)} className="password-toggle">
                 {show ? <EyeOff size={20} /> : <Eye size={20} />}
@@ -85,9 +85,9 @@ export default function Login() {
           <div className="demo-accounts">
             <p className="demo-title">Demo accounts</p>
             <p className="demo-subtitle">Click to autofill Admin. Password: <b>Demo@1234</b></p>
-            <button
-              type="button"
-              onClick={() => setForm({ email: 'admin@medsync.demo', password: 'Demo@1234' })}
+            <button 
+              type="button" 
+              onClick={() => setForm({ email: 'admin@medsync.demo', password: 'Demo@1234' })} 
               className="demo-btn"
             >
               Admin <span>admin@medsync.demo</span>
